@@ -189,7 +189,7 @@ Press `s` to manage your opencode sessions and delete junk that pollutes your me
 | `Esc`    | Cancel / close           |
 
 > [!WARNING]
-> Deletion is permanent and writes directly to the OpenCode database. It is recommended to back up `~/.local/share/opencode/opencode.db` before bulk cleanup.
+> Deletion is permanent and writes directly to the OpenCode database. It is recommended to back up `~/.local/share/opencode/opencode.db` (or `$XDG_DATA_HOME/opencode/opencode.db` if `XDG_DATA_HOME` is set) before bulk cleanup.
 
 ### Message history picker
 
